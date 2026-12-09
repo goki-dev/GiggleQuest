@@ -16,52 +16,10 @@
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
-    <header class="hero">
-      <div class="hero__sky" aria-hidden="true">
-        <span class="spark s1"></span><span class="spark s2"></span><span class="spark s3"></span>
-        <span class="spark s4"></span><span class="spark s5"></span>
-      </div>
-      <div class="hero__inner">
-        <svg class="mascot" viewBox="0 0 160 160" role="img" aria-label="Giggles, the GiggleQuest mascot">
-          <!-- Giggles: a bouncy explorer blob with a map-pin hat -->
-          <ellipse cx="80" cy="150" rx="44" ry="7" fill="rgba(0,0,0,.18)" />
-          <path d="M80 34 C122 34 140 66 138 98 C136 130 112 146 80 146 C48 146 24 130 22 98 C20 66 38 34 80 34 Z" fill="#ffb627" stroke="#3a1d00" stroke-width="5" />
-          <path d="M42 70 C52 52 70 46 86 46" fill="none" stroke="#ffe08a" stroke-width="7" stroke-linecap="round" />
-          <ellipse cx="58" cy="90" rx="9" ry="12" fill="#3a1d00" />
-          <ellipse cx="102" cy="90" rx="9" ry="12" fill="#3a1d00" />
-          <circle cx="61" cy="86" r="3.5" fill="#fff" />
-          <circle cx="105" cy="86" r="3.5" fill="#fff" />
-          <ellipse cx="42" cy="108" rx="9" ry="6" fill="#ff7b6b" opacity=".75" />
-          <ellipse cx="118" cy="108" rx="9" ry="6" fill="#ff7b6b" opacity=".75" />
-          <path d="M60 110 Q80 134 100 110 Z" fill="#7a1f12" stroke="#3a1d00" stroke-width="4" stroke-linejoin="round" />
-          <path d="M68 118 Q80 126 92 118" fill="#ff8c7a" />
-          <!-- hat -->
-          <path d="M44 42 Q80 18 116 42 Q80 50 44 42 Z" fill="#4b2bd6" stroke="#3a1d00" stroke-width="4" stroke-linejoin="round" />
-          <path d="M60 36 Q62 8 80 6 Q98 8 100 36 Q80 42 60 36 Z" fill="#6c4cff" stroke="#3a1d00" stroke-width="4" stroke-linejoin="round" />
-          <path d="M80 12 C73 12 69 17 69 22 C69 29 80 36 80 36 C80 36 91 29 91 22 C91 17 87 12 80 12 Z" fill="#ff4d6d" stroke="#3a1d00" stroke-width="3" />
-          <circle cx="80" cy="22" r="3.5" fill="#fff" />
-        </svg>
-        <div>
-          <h1 class="logo">Giggle<span>Quest</span></h1>
-          <p class="tagline">Small, silly games you can play right now, on a computer, iPad or phone.</p>
-          <a class="cta" href="#library">Pick a game</a>
-        </div>
-      </div>
-    </header>
+    <h1 class="visually-hidden">GiggleQuest games</h1>
+    <main id="games" class="grid"></main>
 
-    <main id="library">
-      <div class="section-head">
-        <h2>The game shelf</h2>
-        <p id="game-count"></p>
-      </div>
-      <div id="games" class="grid"></div>
-    </main>
-
-    <footer>
-      <p>Made for fun. No sign-up, no downloads: just tap and play.</p>
-      <p class="small">© <span id="year"></span> GiggleQuest</p>
-    </footer>
-
-    <script type="module" src="main.js"></script>
+    <script src="games.js"></script>
+    <script src="main.js"></script>
   </body>
 </html>
