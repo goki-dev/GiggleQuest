@@ -16,9 +16,15 @@ const GAMES = [
     color: '#2f6bff',
     status: 'live',
   },
+  {
+    title: 'Dog Escape',
+    url: 'https://goki-dev.github.io/DogEscape/',
+    icon: '🐕',
+    color: '#ff8a3d',
+    status: 'live',
+  },
   // Placeholders: turn one into a real game when it's ready
   // (give it a title, url and image, and set status: 'live').
-  { title: 'Coming soon', icon: '🚀', color: '#ff8a3d', status: 'soon' },
   { title: 'Coming soon', icon: '🎨', color: '#1fb978', status: 'soon' },
   { title: 'Coming soon', icon: '🦄', color: '#ff4d6d', status: 'soon' },
 ];
