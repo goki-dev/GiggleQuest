@@ -19,7 +19,7 @@ const GAMES = [
   {
     title: 'Dog Escape',
     url: 'https://goki-dev.github.io/DogEscape/',
-    icon: '🐕',
+    image: 'assets/dog-escape.jpg',
     color: '#ff8a3d',
     status: 'live',
   },
