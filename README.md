@@ -1,4 +1,4 @@
-# GiggleQuest
+# Kurun
 
 A portal to small browser games. Plain HTML, CSS and JavaScript: no build step.
 
